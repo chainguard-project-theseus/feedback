@@ -13,7 +13,9 @@ body:
     attributes:
       label: Component
       options:
+        - cg-pcre2
         - challoc
+        - thwart
         - Other (say which below)
     validations:
       required: true
@@ -27,10 +29,10 @@ body:
       required: true
 
   - type: textarea
-    id: challoc-features
+    id: components-features
     attributes:
-      label: challoc feature line (challoc only)
-      description: If you can get it, paste the feature line from `challoc_features()` or `malloc_stats_print`.
+      label: Component features
+      description: For example, for challoc, paste the feature line from `challoc_features()` or `malloc_stats_print`.
       render: text
 
   - type: input
