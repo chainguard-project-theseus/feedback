@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/chainguard-project-theseus/.github/blob/main/SECURITY.md
+    about: Please don't file vulnerabilities as issues. Issues here are public. Follow the security policy to report one privately.

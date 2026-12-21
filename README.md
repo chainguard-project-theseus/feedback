@@ -23,6 +23,10 @@ Include:
 
 Issues here are public, so don't include credentials, keys, customer
 data or anything else you wouldn't post publicly.
+
+To report a security vulnerability, please don't open an issue. Follow
+the [security policy](https://github.com/chainguard-project-theseus/.github/blob/main/SECURITY.md)
+instead.
  
 ## Components
  
