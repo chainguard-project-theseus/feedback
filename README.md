@@ -31,9 +31,9 @@ data or anything else you wouldn't post publicly.
   jemalloc, tcmalloc and mimalloc. Status: experimental.
 - [Thwart](https://github.com/chainguard-project-theseus/Thwart):  a server-side template engine for Spring web apps, built to replace runtime template engines like Thymeleaf, JSP and FreeMarker. Status: experimental.
 - [cg-pcre2](https://github.com/chainguard-project-theseus/cg-pcre2): a
-  memory safe reimplementation of of [PCRE2](https://github.com/PCRE2Project/pcre2), built for Wolfi. Status: experimental.
+  memory safe reimplementation of [PCRE2](https://github.com/PCRE2Project/pcre2), built for Wolfi. Status: experimental.
 - [cg-libpng](https://github.com/chainguard-project-theseus/cg-libpng): a
-  memory safe reimplementation of of [libpng](http://www.libpng.org/pub/png/libpng.html), built for Wolfi. Status: experimental.
+  memory safe reimplementation of [libpng](http://www.libpng.org/pub/png/libpng.html), built for Wolfi. Status: experimental.
 
 
 ## Pull requests
